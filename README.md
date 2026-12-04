@@ -13,12 +13,12 @@ Here are some ideas to get you started:
 - 📫 How to reach me: yihe8552@gmail.com
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+- 🤝 Connect with me >> [SWE Los Angeles](https://losangeles.swe.org/), [SWE @ UCLA](https://ucla.swe.org/), [ACM AI @ UCLA](https://ai.uclaacm.com/), [First-Gen @ UCLA](https://firsttogo.ucla.edu/)
 -->
 
 - 🎒 I’m an ECE graduate student at [UCLA HCI](https://hci.ucla.edu/#projects)
 - 🎓 Received Dual B.Eng. degrees in EIE/EEE from [UESTC](https://en.uestc.edu.cn/) 
 - 👩‍💻 Currently [Building](https://github.com/XU1hEEE/My-Projects) · [Reading](https://github.com/XU1hEEE/My-Reading) · [Writing](https://xu1heee.github.io/basquecake-hai/) about Auto Reasoning · Agentic AI · LLM Systems Eval
-- 🤝 Connect with me >> [SWE Los Angeles](https://losangeles.swe.org/), [SWE @ UCLA](https://ucla.swe.org/), [ACM AI @ UCLA](https://ai.uclaacm.com/), [First-Gen @ UCLA](https://firsttogo.ucla.edu/)
 - 💬 Chat with me >> marinaxu27 [at] gmail.com
 
 Love sunshine 🌞, fast food 🍕, and playing the keyboard 🎹. 
