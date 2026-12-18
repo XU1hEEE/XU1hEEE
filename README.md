@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 -->
 
 - 🎒 I’m an ECE graduate student at [UCLA HCI](https://hci.ucla.edu/#projects)
-- 🎓 Received Dual B.Eng. degrees in EIE/EEE from [UESTC](https://en.uestc.edu.cn/) 
+- 🎓 Received dual B.Eng. degrees in EIE/EEE from [@UESTC](https://github.com/uestc1956).
 - 👩‍💻 Currently [Building](https://github.com/XU1hEEE/My-Projects) · [Reading](https://github.com/XU1hEEE/My-Reading) · [Writing](https://xu1heee.github.io/basquecake-hai/) about Auto Reasoning · Agentic AI · LLM Systems Eval
 - 💬 Chat with me >> marinaxu27 [at] gmail.com
 
